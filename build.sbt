@@ -13,7 +13,7 @@ scalacOptions ++= Seq(
 // SkillsJars: extract agent Skills with `./sbta extractSkillsJars`
 skillsJarsOutputDir := Some(file(".kiro/skills"))
 
-val zioVersion = "2.1.27"
+val zioVersion = "2.1.28"
 
 libraryDependencies ++= Seq(
   "dev.zio" %% "zio"         % zioVersion,
@@ -26,8 +26,8 @@ libraryDependencies ++= Seq(
   "dev.zio" %% "zio-test-sbt" % zioVersion % Test,
 
   // interop with the official ACP Java SDK
-  "com.agentclientprotocol" % "acp-core"          % "0.83.0" % Test,
-  "com.agentclientprotocol" % "acp-json-jackson2" % "0.83.0" % Test,
+  "com.agentclientprotocol" % "acp-core"          % "0.84.0" % Test,
+  "com.agentclientprotocol" % "acp-json-jackson2" % "0.84.0" % Test,
 
   // CrossSdkSpec runs the ACP cross-SDK suite (Java and Kotlin SDKs, raw JSON-RPC driver) in a container
   "org.testcontainers" % "testcontainers" % "2.0.5" % Test,
@@ -35,7 +35,7 @@ libraryDependencies ++= Seq(
   // validates our wire format against the vendored ACP v1 JSON Schema
   "com.networknt" % "json-schema-validator" % "3.0.9" % Test,
 
-  "com.jamesward" % "skills" % "0.0.31" % Skills,
+  "com.jamesward" % "skills" % "0.0.33" % Skills,
 )
 
 fork := true
