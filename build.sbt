@@ -35,7 +35,7 @@ libraryDependencies ++= Seq(
   // validates our wire format against the vendored ACP v1 JSON Schema
   "com.networknt" % "json-schema-validator" % "3.0.9" % Test,
 
-  "com.jamesward" % "skills" % "0.0.33" % Skills,
+  "com.jamesward" % "skills" % "0.0.34" % Skills,
 )
 
 fork := true
