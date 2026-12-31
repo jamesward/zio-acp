@@ -9,8 +9,9 @@ sbt-ci-release with `versionScheme := Some("semver-spec")`.
 
 ## Skills
 
-- Follow the `zen-of-projects` Skill (extract with `./sbta extractSkillsJars` into the gitignored `.kiro/skills/`);
-  this file records only project-specific facts and exceptions. Read the relevant Skills before working.
+- Follow the `zen-of-projects` Skill; this file records only project-specific facts and exceptions. The Skills come
+  from the `skills` MCP server (`.mcp.json`; in Claude Code read them as resources). Read the relevant Skills before
+  working.
 - For Scala 3 and ZIO code (writing or reviewing it), follow `zen-of-scala`.
 - For design, domain modeling, effects and testing strategy, follow `zen-of-james`.
 
